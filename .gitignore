@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+.jupyter/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+*.log
+.DS_Store
+Thumbs.db
+
+/outputs/
+/CSV/
+
+# Local source documents and generated analysis outputs
+/Final notebook/sources/
+/Final notebook/results/
+/Final notebook/originals/
+/Final notebook/data/cleaning_audit.json
+/Final notebook/data/r_verification.txt
+*.pdf
+
